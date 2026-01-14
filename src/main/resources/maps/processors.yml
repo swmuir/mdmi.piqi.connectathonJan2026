@@ -1,0 +1,21 @@
+version: 2.1
+postprocessors:
+    fhir:
+       name: FHIRR4PostProcessorJson
+       class: org.mdmi.processors.fhir.FHIRR4PostProcessorJson
+       groups:
+         - xxFHIRR4JSON
+ 
+sourcesemanticprocessors:
+    sourcelog:
+        name: SourceLogSemantic
+        class: org.mdmi.core.engine.semanticprocessors.LogSemantic
+        arguments:
+          direction: FROM         
+targetsemanticprocessors:
+    targetlog:
+        name: TargetLogSemantic
+        class: org.mdmi.core.engine.semanticprocessors.LogSemantic
+        arguments:
+          direction: TO
+                     
